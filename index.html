@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="resta1urant.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>restaurant</title>
+  </head>
+  <body>
+
+    <!-- navbar -->
+
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Restaurant</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a class="nav-link" href="#">Home</a>
+              <a class="nav-link" href="#specials">Specials</a>
+              <a class="nav-link" href="#menus">Menus</a>
+              <a class="nav-link" href="#chefs">Chefs</a>
+              <a class="nav-link" href="#contact">Contact</a>
+            </div>
+          </div>
+        </div>
+     </nav>
+
+     <!-- carousels -->
+
+     <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="slider-pic-one.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="slider-pic-two.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="slider-pic-thre.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- specials -->
+
+  <div class="specials p-3" id="specials">
+    <div class="container m-3">
+      <div class="grid">
+        <div class="row">
+          <div class="col-md-4 text-center">
+            <i class="fa-solid fa-hand-holding-droplet fa-4x text-success"></i>
+            <p class="h4 fw-bold my-3">Hand Picked Items</p>
+            <p class="lead">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          </div>
+          <div class="col-md-4 text-center">
+            <i class="fa-solid fa-heart fa-4x text-danger"></i>
+            <p class="h4 fw-bold my-3">Made with Love</p>
+            <p class="lead">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          </div>
+          <div class="col-md-4 text-center">
+            <i class="fa-regular fa-hand-pointer fa-4x text-warning"></i>
+            <p class="h4 fw-bold my-3">Delicious Food</p>
+            <p class="lead">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- menus -->
+
+  <div class="menus p-5 bg-dark text-white" id="menus">
+    <div class="container m-5">
+      <div class="grid">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="h2">Avacado Mixup</p>
+            <p class="lead">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          </div>
+          <div class="col-md-6">
+             <video controls class="img-fluid vid">
+                 <source src="/Users/AD20364202/Downloads/IMG_2819.mov" type="video/mp4">
+             </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- chefs -->
+
+  <section class="chefs p-5" id="chefs">
+    <div class="container m-5">
+      <div class="grid">
+        <div class="row">
+          <div class="col-md-3">
+            <div class="card shadow-lg my-3" style="width: 18rem;">
+              <img src="./pro1.jpg" class="card-img-top img-fluid" alt="...">
+              <div class="card-body">
+                <h5 class="card-title h4">Michael Niwan</h5>
+                <p class="text-muted">master cheif</p>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <div class="d-flex justify-content-around">
+                  <i class="fa-brands fa-facebook fa-2x text-primary"></i>
+                  <i class="fa-brands fa-twitter fa-2x text-info"></i>
+                  <i class="fa-brands fa-youtube fa-2x text-danger"></i>
+                  <i class="fa-brands fa-instagram fa-2x text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card shadow-lg my-3" style="width: 18rem;">
+              <img src="./pro2.jpg" class="card-img-top img-fluid" alt="...">
+              <div class="card-body">
+                <h5 class="card-title h4">Aditya</h5>
+                <p class="text-muted">master cheif</p>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <div class="d-flex justify-content-around">
+                  <i class="fa-brands fa-facebook fa-2x text-primary"></i>
+                  <i class="fa-brands fa-twitter fa-2x text-info"></i>
+                  <i class="fa-brands fa-youtube fa-2x text-danger"></i>
+                  <i class="fa-brands fa-instagram fa-2x text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card shadow-lg my-3" style="width: 18rem;">
+              <img src="./pro3.jpg" class="card-img-top img-fluid" alt="...">
+              <div class="card-body">
+                <h5 class="card-title h4">Wolses</h5>
+                <p class="text-muted">master cheif</p>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <div class="d-flex justify-content-around">
+                  <i class="fa-brands fa-facebook fa-2x text-primary"></i>
+                  <i class="fa-brands fa-twitter fa-2x text-info"></i>
+                  <i class="fa-brands fa-youtube fa-2x text-danger"></i>
+                  <i class="fa-brands fa-instagram fa-2x text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card shadow-lg my-3" style="width: 18rem;">
+              <img src="./pro4.jpg" class="card-img-top img-fluid" alt="...">
+              <div class="card-body">
+                <h5 class="card-title h4">Faraday</h5>
+                <p class="text-muted">master cheif</p>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <div class="d-flex justify-content-around">
+                  <i class="fa-brands fa-facebook fa-2x text-primary"></i>
+                  <i class="fa-brands fa-twitter fa-2x text-info"></i>
+                  <i class="fa-brands fa-youtube fa-2x text-danger"></i>
+                  <i class="fa-brands fa-instagram fa-2x text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="Contact p-5 bg-dark text-white" id="contact">
+    <div class="container m-5">
+      <div class="grid">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="lead">Copy Right &#169; 2023</p>
+            <small>Restaurant,<br>
+              vijaynagar,banglore,<br>
+              India-560040
+            </small>
+          </div>
+          <div class="col-md-6">
+            <div class="mb-1 wid">
+              <label for="exampleFormControlInput1" class="form-label"></label>
+              <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Your Name">
+            </div>
+            <div class="mb-1 wid">
+              <label for="exampleFormControlInput1" class="form-label"></label>
+              <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Your Email">
+            </div>
+            <div class="mb-1 wid">
+              <label for="exampleFormControlInput1" class="form-label"></label>
+              <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Your Mobile Number">
+            </div>
+            <div class="mb-3 wid">
+              <label for="exampleFormControlTextarea1" class="form-label"></label>
+              <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" placeholder="Your Text"></textarea>
+            </div>
+            <div class="mb-1">
+              <button type="submit" class="btn btn-warning">Submit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  </body>
+</html>
